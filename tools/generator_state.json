@@ -1,5 +1,5 @@
 {
-  "rotation_index": 1,
+  "rotation_index": 2,
   "published_skills": [
     "distributed-lock-redis",
     "memory-heap-profiler",
@@ -19,7 +19,8 @@
     "kubernetes-graceful-shutdown-probe-validator",
     "flaky-test-timing-jitter-analyzer",
     "high-entropy-secret-entropy-detector",
-    "sliding-window-rate-limiter-auditor"
+    "sliding-window-rate-limiter-auditor",
+    "file-descriptor-leak-correlator"
   ],
-  "last_run": "2026-12-05 20:49:34"
+  "last_run": "2026-12-06 20:43:39"
 }
