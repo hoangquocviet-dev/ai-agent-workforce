@@ -1,5 +1,5 @@
 {
-  "rotation_index": 6,
+  "rotation_index": 1,
   "published_skills": [
     "distributed-lock-redis",
     "memory-heap-profiler",
@@ -24,7 +24,8 @@
     "api-naming-convention-auditor",
     "cicd-pipeline-stage-bottleneck-analyzer",
     "property-boundary-equivalence-partition-validato",
-    "static-taint-injection-pattern-scanner"
+    "static-taint-injection-pattern-scanner",
+    "database-range-partitioning-advisor"
   ],
-  "last_run": "2026-12-11 20:30:59"
+  "last_run": "2026-12-12 20:42:27"
 }
