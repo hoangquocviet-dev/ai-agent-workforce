@@ -1,5 +1,5 @@
 {
-  "rotation_index": 5,
+  "rotation_index": 6,
   "published_skills": [
     "distributed-lock-redis",
     "memory-heap-profiler",
@@ -29,7 +29,8 @@
     "asyncio-task-leak-detector",
     "cognitive-complexity-nesting-auditor",
     "container-security-layer-order-auditor",
-    "openapi-path-parameter-mutation-validator"
+    "openapi-path-parameter-mutation-validator",
+    "content-security-policy-direct-directive-auditor"
   ],
-  "last_run": "2026-12-16 20:15:08"
+  "last_run": "2026-12-17 20:36:20"
 }
