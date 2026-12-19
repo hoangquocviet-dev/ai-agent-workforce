@@ -1,5 +1,5 @@
 {
-  "rotation_index": 1,
+  "rotation_index": 2,
   "published_skills": [
     "distributed-lock-redis",
     "memory-heap-profiler",
@@ -31,7 +31,8 @@
     "container-security-layer-order-auditor",
     "openapi-path-parameter-mutation-validator",
     "content-security-policy-direct-directive-auditor",
-    "token-bucket-rate-limiter-auditor"
+    "token-bucket-rate-limiter-auditor",
+    "garbage-collection-pause-spike-analyzer"
   ],
-  "last_run": "2026-12-18 20:24:21"
+  "last_run": "2026-12-19 20:40:06"
 }
