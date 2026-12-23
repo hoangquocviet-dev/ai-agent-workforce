@@ -1,0 +1,34 @@
+name: Verify Agent Skills
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run all skill workflow self-tests
+        run: |
+          python - <<'EOF'
+          import pathlib, subprocess, sys
+          root = pathlib.Path(".")
+          scripts = sorted(list(root.glob("agents/*/skills/*/workflow.py")) + list(root.glob("templates/*/workflow.py")))
+          assert scripts, "No workflow.py files found"
+          failed = []
+          for wf in scripts:
+              res = subprocess.run([sys.executable, str(wf)], capture_output=True, text=True, timeout=20)
+              if res.returncode != 0:
+                  failed.append((str(wf), res.stderr or res.stdout))
+          print(f"Verified {len(scripts)} skill workflows ({len(failed)} failed).")
+          for path, err in failed:
+              print(f"::error file={path}::{err}")
+          if failed:
+              sys.exit(1)
+          EOF
