@@ -1,10 +1,10 @@
-# 🤖 AI Agent Workforce & Curated Skills
+# AI Agent Workforce & Curated Skills
 
 A modular, production-ready roster of specialized AI agents. Each agent maintains a dedicated kit of actionable skills, workflows, and prompts designed for autonomous coding environments (Antigravity, Cursor, Claude Code, OpenAI Swarms, LangChain/CrewAI).
 
 ---
 
-## 👥 The Agent Roster
+## The Agent Roster
 
 | Agent Identifier | Focus Area | Core Competencies |
 | :--- | :--- | :--- |
@@ -17,7 +17,7 @@ A modular, production-ready roster of specialized AI agents. Each agent maintain
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 ai-agent-workforce/
@@ -36,12 +36,12 @@ ai-agent-workforce/
 
 ---
 
-## 🤝 Community Contributions
+## Community Contributions
 
 We actively welcome issues, skill proposals, and pull requests! Please check our [Contributing Guide](CONTRIBUTING.md) to propose a skill or submit your own.
 
 ---
 
-## 📄 License
+## License
 
 Distributed under the MIT License. See [LICENSE](LICENSE) for more details.
